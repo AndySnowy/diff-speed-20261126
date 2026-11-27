@@ -1,4 +1,4 @@
-// Entry driver: reads each case, answers it with solve.js, writes answers.
+// Driver: diffs every input case through solve.js, then writes answers.json.
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 import * as v8 from 'node:v8';
